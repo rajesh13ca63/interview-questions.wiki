@@ -103,4 +103,16 @@ Generator-Yield/Next & Async-Await https://codeburst.io/javascript-generator-yie
 * foreach reduce filter when used
 * Multi threaded javascript  
 * Compare React with other JavaScript frameworks.  
+* Write a custom service to call ajax in angular.
+* Create a multiselect dropdown menu to select and remove.
+* How to convert string to array- split method.
+* Types of binding in angular.
+* Angular6 new features.
+* Type of event in angular.
+* Snippet of routing in angular.
+* Template in angular.
+* Remove duplicate from an array.
+* Print root to leaf in a tree.
+* How to check array or object.
+
  
